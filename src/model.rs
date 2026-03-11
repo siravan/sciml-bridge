@@ -65,7 +65,7 @@ impl Expr {
             "times" => format!("({}) * ({})", l, r),
             "minus" => format!("({}) - ({})", l, r),
             "divide" => format!("({}) / ({})", l, r),
-            "pow" => format!("({}) ^ ({})", l, r),
+            "power" => format!("({}) ^ ({})", l, r),
             _ => format!("{}({}, {})", op, l, r),
         }
     }

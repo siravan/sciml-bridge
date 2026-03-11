@@ -15,6 +15,6 @@ eqs = [
 
 @mtkcompile sys = System(eqs, t)
 
-open("lorenz.json", "w") do fd
+open("models/lorenz.json", "w") do fd
     write(fd, JSON.json(dictify_ode(sys)))
 end
